@@ -107,17 +107,21 @@ header {
   left: 0;
   right: 0;
   z-index: 40;
-  padding: 18px 0;
-  transition: all 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+  padding: 15px 0;
+  background: rgba(28, 16, 13, 0.78);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(250, 242, 230, 0.14);
+  transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
 }
 header.scrolled {
   top: 0;
   padding: 11px 0;
-  background: rgba(28, 16, 13, 0.88);
-  backdrop-filter: blur(14px);
-  border-bottom: 1px solid rgba(212, 163, 62, 0.22);
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  background: rgba(28, 16, 13, 0.94);
+  border-bottom: 1px solid rgba(212, 163, 62, 0.25);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
 }
+
 .nav {
   display: flex;
   align-items: center;
